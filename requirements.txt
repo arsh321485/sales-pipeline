@@ -1,0 +1,25 @@
+# Job Scraper Requirements
+requests==2.31.0
+selenium==4.16.0
+webdriver-manager==4.0.1
+beautifulsoup4==4.12.2
+lxml==5.1.0
+
+# CrewAI Multi-Agent System Requirements
+crewai==0.86.0
+crewai-tools==0.12.1
+langchain-openai==0.2.9
+python-dotenv==1.0.0
+
+# Optional but recommended
+pandas==2.1.4
+openpyxl==3.1.2
+
+
+#pip install streamlit==1.28.1 pymongo==4.6.0 "pymongo[srv]==4.6.0" streamlit-lottie==0.0.5 httpx==0.25.0 aiohttp==3.9.1
+
+requests==2.31.0
+gspread==5.12.0
+google-auth-oauthlib==1.2.0
+google-auth-httplib2==0.2.0
+google-auth==2.25.2
