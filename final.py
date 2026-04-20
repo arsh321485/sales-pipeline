@@ -6319,20 +6319,20 @@ MONGO_DB  =os.getenv("MONGO_DB")
 # ── Pipeline settings ────────────────────────────────────────────────────────
 JOB_FILE   = "new_jobs_temp.json"
 #JOB_FILE= r"C:\Users\DELL\Downloads\files\cybersecurity_remote_jobs.json"
-MAX_JOBS   = 2
-OUTPUT_DIR = Path("pipeline_output_15_jobs")
+MAX_JOBS   = 5
+OUTPUT_DIR = Path("pipelineoutput_15_jobs")
 
 
 
 SENDER_ACCOUNTS = [
     {
         "name": "Ashish",
-        "email": "ashish@secureitlab.org",
+        "email": "ashish.sharma@secureitlab.org",
         "reply_to": "ashish@secureitlabservices.com"  # ← Add this
     },
     {
         "name": "Yash",
-        "email": "yash.rohatgi@secureitlab.org",
+        "email": "yash@secureitlab.org",
         "reply_to": "yash.rohatgi@secureitlabservices.com"  # ← Add this
     },
     {
